@@ -1,1 +1,1 @@
-[image]http://www.tesst.com
+(image)http://www.tesst.com
